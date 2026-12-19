@@ -5,36 +5,24 @@
       "group": "CODEX",
       "title": "Уголовный кодекс РФ (УК РФ)",
       "version": "2026.12",
-      "url": "https://raw.githubusercontent.com/Brzezinski94/advocate-cloud/refs/heads/main/uk_rf.txt"
-    },
-    {
-      "id": "upk_rf",
-      "group": "CODEX",
-      "title": "Уголовно-процессуальный кодекс РФ (УПК РФ)",
-      "version": "2026.12",
-      "url": "https://raw.githubusercontent.com/Brzezinski94/advocate-cloud/refs/heads/main/catalog.json"
+      "url": "https://githubusercontent.com"
     },
     {
       "id": "plenum_41",
       "group": "PLENUM",
+      "category": "CRIMINAL",
       "title": "ПП ВС РФ № 41 (Мера пресечения: стража, домашний арест)",
       "version": "2026.10",
-      "url": "https://raw.githubusercontent.com/Brzezinski94/advocate-cloud/refs/heads/main/catalog.json"
-    }
-  ],
-  "templates": [
-    {
-      "id": "tpl_criminal",
-      "title": "Уголовный процесс (следствие и суд)",
-      "version": "2026.12",
-      "url": "https://raw.githubusercontent.com/Brzezinski94/advocate-cloud/refs/heads/main/catalog.json"
+      "url": "https://githubusercontent.com"
     },
     {
-      "id": "tpl_civil",
-      "title": "Гражданский и арбитражный процесс",
-      "version": "2026.12",
-      "url": "https://raw.githubusercontent.com/Brzezinski94/advocate-cloud/refs/heads/main/catalog.json"
+      "id": "plenum_25",
+      "group": "PLENUM",
+      "category": "CIVIL",
+      "title": "ПП ВС РФ № 25 (Применение судами раздела I части первой ГК РФ)",
+      "version": "2026.10",
+      "url": "https://githubusercontent.com"
     }
-  ]
+  ],
+  "templates": []
 }
-
