@@ -1,1 +1,40 @@
+{
+  "laws": [
+    {
+      "id": "uk_rf",
+      "group": "CODEX",
+      "title": "Уголовный кодекс РФ (УК РФ)",
+      "version": "2026.12",
+      "url": "https://githubusercontent.com"
+    },
+    {
+      "id": "upk_rf",
+      "group": "CODEX",
+      "title": "Уголовно-процессуальный кодекс РФ (УПК РФ)",
+      "version": "2026.12",
+      "url": "https://githubusercontent.com"
+    },
+    {
+      "id": "plenum_41",
+      "group": "PLENUM",
+      "title": "ПП ВС РФ № 41 (Мера пресечения: стража, домашний арест)",
+      "version": "2026.10",
+      "url": "https://githubusercontent.com"
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl_criminal",
+      "title": "Уголовный процесс (следствие и суд)",
+      "version": "2026.12",
+      "url": "https://githubusercontent.com"
+    },
+    {
+      "id": "tpl_civil",
+      "title": "Гражданский и арбитражный процесс",
+      "version": "2026.12",
+      "url": "https://githubusercontent.com"
+    }
+  ]
+}
 
